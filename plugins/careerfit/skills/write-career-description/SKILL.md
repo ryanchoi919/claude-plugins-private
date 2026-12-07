@@ -27,7 +27,7 @@ description: careerfit 경력기술서(A4) 작성. 회사판은 기본 경력기
      --title <파일명> --target "<회사> <직무> 지원" --name <name> --contact "<email> · <phone>" [--break-projects]
    ```
 6. PDF와 검사: `python3 ${CLAUDE_PLUGIN_ROOT}/scripts/chrome.py pdf <html> <pdf>` → `python3 ${CLAUDE_PLUGIN_ROOT}/scripts/pdf_check.py <pdf> --kind A4 --max-pages 3`. 넘치면 실행 과정 → 회사별 상세 → 핵심 역량 순으로 줄인다 (의사결정·결과는 끝까지 지킨다). 프로젝트 제목이 쪽 끝에 걸리면 `--break-projects`
-7. `[확인 필요]`가 남아 있으면 제출본이 아니다. 사용자에게 묻고 채운 뒤 다시 렌더
+7. `[확인 필요]`가 남아 있으면 제출본이 아니다. 항목마다 한 질문으로 사용자에게 묻고(`${CLAUDE_PLUGIN_ROOT}/references/asking.md`) 채운 뒤 다시 렌더
 8. 마크다운은 지원 폴더에 두고(커밋 대상), HTML·PDF는 제출 파일명 규칙을 따른다
 
 ## 기본본 모드

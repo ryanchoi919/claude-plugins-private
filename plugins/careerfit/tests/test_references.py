@@ -12,6 +12,7 @@ REQUIRED = {
     "job-sources.md": ["saramin", "jobkorea", "bzpp", "career_years", "exclude", "seen.json", "1초", "로그인"],
     "career-interview.md": ["1층", "2층", "3층", "4층", "5층", "6층", "7층", "MECE", "공백기", "상시 업무",
                             "## 경력 방향", "## 경력 타임라인", "## 인터뷰 진행", "[확인 필요", "귀속", "지어내지"],
+    "asking.md": ["AskUserQuestion", "(Recommended)", "Other", "최대 4문항", "텍스트"],
     "korean-career-description-guide.md": ["문제 → 행동 → 결과", "A4 1~3장", "출처"],
     "schemas.md": ["CAREER.md", "claims.md", "insights.md", "준비 중", "지원 취소", "영역", "임팩트",
                    "## 경력 방향", "## 경력 타임라인", "## 인터뷰 진행", "search", "seen.json"],

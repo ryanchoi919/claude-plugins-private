@@ -5,7 +5,7 @@ description: careerfit 커리어 갱신. setup을 한 번 마친 뒤(CAREER.md�
 
 # 커리어 갱신
 
-스키마: `${CLAUDE_PLUGIN_ROOT}/references/schemas.md`. 사실 규칙: `${CLAUDE_PLUGIN_ROOT}/references/attribution-and-facts.md`
+스키마: `${CLAUDE_PLUGIN_ROOT}/references/schemas.md`. 사실 규칙: `${CLAUDE_PLUGIN_ROOT}/references/attribution-and-facts.md`. 묻는 방식: `${CLAUDE_PLUGIN_ROOT}/references/asking.md` (AskUserQuestion으로 한 결정에 한 질문, 선택지 2~4개·권장안 먼저, 한 호출 최대 4문항)
 
 ## 0. 선행 확인
 - 작업 폴더의 `CAREER.md`를 `python3 ${CLAUDE_PLUGIN_ROOT}/scripts/config.py <CAREER.md>`로 읽는다. 없으면 setup 스킬로 보내고 멈춘다
@@ -32,7 +32,7 @@ description: careerfit 커리어 갱신. setup을 한 번 마친 뒤(CAREER.md�
 
 ## 4. 진행 중 회사판
 - `python3 ${CLAUDE_PLUGIN_ROOT}/scripts/status.py scan <applications>`로 상태가 `준비 중`·`서류 제출`·`서류 전형`·`면접`인 지원 건을 찾는다
-- 바뀐 프로젝트·문구를 쓰는 회사판 목록을 상태와 함께 보여주고 파생 갱신 여부를 묻는다
+- 바뀐 프로젝트·문구를 쓰는 회사판 목록을 상태와 함께 보여주고 파생 갱신 여부를 건마다 한 질문으로 묻는다 (질문에 회사·상태·바뀐 사실을 다시 적는다)
   - `준비 중`: 갱신 권장 (아직 제출 전)
   - `서류 제출`·`서류 전형`: 이미 제출한 서류는 다시 내지 않는다. 면접 대비용으로 바뀐 사실만 `진행 상황.md`에 메모할지 묻는다
   - `면접`: 서류는 그대로 두고, 바뀐 사실·수치를 면접 방어 목록에 반영할지 묻는다

@@ -5,7 +5,7 @@ description: careerfit 공고 탐색. 사람인·잡코리아·비즈니스피�
 
 # 공고 탐색
 
-규칙: `${CLAUDE_PLUGIN_ROOT}/references/job-sources.md` (조건 형식·소스별 특성·수집 예절), `${CLAUDE_PLUGIN_ROOT}/references/schemas.md`
+규칙: `${CLAUDE_PLUGIN_ROOT}/references/job-sources.md` (조건 형식·소스별 특성·수집 예절), `${CLAUDE_PLUGIN_ROOT}/references/schemas.md`. 묻는 방식: `${CLAUDE_PLUGIN_ROOT}/references/asking.md` (AskUserQuestion으로 한 결정에 한 질문, 선택지 2~4개·권장안 먼저, 한 호출 최대 4문항)
 
 판정: `CAREER.md`가 없으면 setup으로 안내하고 멈춘다. frontmatter에 `search.keywords`가 없으면 "처음 실행", 있으면 "다시 탐색".
 
@@ -23,7 +23,7 @@ description: careerfit 공고 탐색. 사람인·잡코리아·비즈니스피�
    - `exclude`: 경력직이면 "인턴", "신입"부터. `## 경력 방향`의 피할 것
    - `must`·`prefer`: 고용형태·산업 선호
    - `sources`: 세 곳 모두 (bzpp는 경력 10년 이상·리더 포지션에 강하다고 한 줄 덧붙인다)
-3. 확정: 사용자가 고치거나 승인하면 `CAREER.md` frontmatter `search`에 쓰고(`updated` = 오늘), 본문 `## 탐색 조건 메모`에 근거를 남긴다. 확인: `python3 ${CLAUDE_PLUGIN_ROOT}/scripts/job_search.py urls <CAREER.md>`
+3. 확정: 표를 보여준 뒤 AskUserQuestion으로 `확정 (Recommended)` / `수정`을 묻는다(고칠 값은 Other로). 확정하면 `CAREER.md` frontmatter `search`에 쓰고(`updated` = 오늘), 본문 `## 탐색 조건 메모`에 근거를 남긴다. 확인: `python3 ${CLAUDE_PLUGIN_ROOT}/scripts/job_search.py urls <CAREER.md>`
 4. 이력 저장소가 비어 있으면 조건을 지어내지 않는다. setup의 처음부터 인터뷰를 먼저 권하고, 사용자가 바로 찾고 싶다면 `## 경력 방향` 1층 질문(목표 직무·경력 연수·지역)만 묻고 진행한다
 
 ## 2. 수집
@@ -60,7 +60,7 @@ python3 ${CLAUDE_PLUGIN_ROOT}/scripts/job_search.py fetch <CAREER.md> --out <sea
 - 버린 것에 사유를 말하면 `제외`와 사유를 mark한다 (예: "계약직", "산업 무관")
 
 ## 6. 조건 조정 제안 (자동)
-매 탐색 끝에 근거가 있는 것만 1~3개 제안하고, 승인받으면 `search`를 고치고 `updated`를 갱신한다:
+매 탐색 끝에 근거가 있는 것만 1~3개 제안하고(제안마다 한 질문, `반영` / `그대로`), 승인받으면 `search`를 고치고 `updated`를 갱신한다:
 - 결과가 적음(`상`+`중` 3건 미만): 키워드 동의어 추가, 경력 범위 완화, 지역 확대 중 원 건수로 효과가 큰 것
 - 결과가 너무 많음(1차 추림 후 40건 초과): 키워드 구체화, `exclude` 추가
 - 같은 `제외` 사유가 2번 이상: 그 사유를 `exclude`·`must`로 옮기기

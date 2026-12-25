@@ -1,0 +1,7 @@
+{
+  "name": "notion-template-studio",
+  "version": "0.1.0",
+  "description": "노션 마켓 판매용 템플릿을 기획 → 개발 → 테스트 → 검증 4단계로 만든다. 단계별 스킬, 공통 채점표(종류별 항목 분리), 과정을 모르는 검증 전용 에이전트 포함.",
+  "author": { "name": "ryanchoi" },
+  "keywords": ["notion", "template", "marketplace", "qa"]
+}

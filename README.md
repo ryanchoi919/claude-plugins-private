@@ -22,6 +22,7 @@ Private repo — Claude Code needs GitHub access to fetch it (`gh auth status`, 
 | [`gh-issue-flow`](plugins/gh-issue-flow) | GitHub issue/PR lifecycle kit on `gh` cli: create an issue, pick the next one to work on, merge a PR (CI check, merge, cleanup) |
 | [`repo-health-audit`](plugins/repo-health-audit) | Recurring full-repo audit across security/UX/performance/DB lenses; files issues only for P0/P1 findings and opens auto-fix PRs for the mechanical ones |
 | [`careerfit`](plugins/careerfit) | Headhunter-style career kit: evidence-backed career store (top-down interview from scratch), job search on Saramin / JobKorea / BusinessPeople, per-posting strategy brief, resume / career description / portfolio with a claims ledger and final consistency review, result tracking |
+| [`notion-template-studio`](plugins/notion-template-studio) | Notion marketplace template kit: plan → build → test → verify, shared rubric with per-type items, blind verifier agent, approval gates for submit/publish/delete; runs inside the notion-templates repo |
 
 ## Adding a new plugin
 

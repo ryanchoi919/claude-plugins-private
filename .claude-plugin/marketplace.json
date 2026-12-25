@@ -34,6 +34,11 @@
       "name": "careerfit",
       "source": "./plugins/careerfit",
       "description": "Headhunter-style career kit: organize your career history into an evidence-backed store (top-down interview when starting from nothing), find matching postings on Saramin / JobKorea / BusinessPeople, plan a strategy brief per job posting, then write resume / career description / portfolio with a claims ledger and a final consistency review, and track results to learn what works."
+    },
+    {
+      "name": "notion-template-studio",
+      "source": "./plugins/notion-template-studio",
+      "description": "노션 마켓 판매용 템플릿 제작 키트: 기획 → 개발 → 테스트 → 검증. 공통 채점표(종류별 항목 분리), 과정을 모르는 검증 에이전트, 제출·게시·삭제 확인 관문. 노션 템플릿 저장소에서 실행."
     }
   ]
 }

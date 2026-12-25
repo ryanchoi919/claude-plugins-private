@@ -23,6 +23,7 @@ Private repo — Claude Code needs GitHub access to fetch it (`gh auth status`, 
 | [`repo-health-audit`](plugins/repo-health-audit) | Recurring full-repo audit across security/UX/performance/DB lenses; files issues only for P0/P1 findings and opens auto-fix PRs for the mechanical ones |
 | [`careerfit`](plugins/careerfit) | Headhunter-style career kit: evidence-backed career store (top-down interview from scratch), job search on Saramin / JobKorea / BusinessPeople, per-posting strategy brief, resume / career description / portfolio with a claims ledger and final consistency review, result tracking |
 | [`notion-template-studio`](plugins/notion-template-studio) | Notion marketplace template kit: plan → build → test → verify, shared rubric with per-type items, blind verifier agent, approval gates for submit/publish/delete; runs inside the notion-templates repo |
+| [`webtoon-desk`](plugins/webtoon-desk) | Learning-goal-driven webtoon pre-production: lesson brief → 6-panel cause-and-effect story with setup/payoff table → panel script and dialogue → scene plan and image prompts; approval at each stage, cold-reader story review and lesson review |
 
 ## Adding a new plugin
 

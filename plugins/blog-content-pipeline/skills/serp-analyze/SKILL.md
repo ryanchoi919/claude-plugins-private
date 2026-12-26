@@ -7,6 +7,8 @@ description: Step 2 of the content pipeline — analyze competing search results
 
 Second step of the content pipeline. Turns the pain points found in `trend-retrieve` into a concrete content gap versus what's already ranking.
 
+If `keyword-research` ran for this post, start from the SERP notes in its `keyword.md`. Do not repeat the same searches; read further only where the notes leave a question open.
+
 ## Steps
 
 1. From the pain points gathered in `trend-retrieve`, define the actual search queries the audience would type (not just the seed topic — the literal phrasing a searcher would use).

@@ -51,6 +51,8 @@ A purely honest, flat card doesn't earn the click. Add a little more pull than p
 
 Respect the constitution's line limits and however the copy is rendered (some setups auto-fit the font to the width, some hard-cap characters). Write the accurate line first; don't cram a worse phrasing to hit a character count. If a line genuinely can't fit even after the renderer's shrink, shorten the copy rather than accept an overflow or an awkward abbreviation.
 
+**Gate override:** if `CONSTITUTION.md` has an **Approval Gates** section and `thumbnail` is not listed there, do not stop at this step's approval. Continue to the next step and include this step's output in the report at the next listed gate. Without that section, the approval below always applies.
+
 ## Steps
 
 1. Confirm the project uses hand-written thumbnail copy (else skip to `seo-vet`).

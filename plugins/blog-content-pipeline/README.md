@@ -29,6 +29,7 @@ Since this is a private repository, Claude Code needs GitHub access to fetch it 
 | `constitution` | Sets up/updates `CONSTITUTION.md` — brand, audience, voice, taxonomy, formatting rules, growth mechanics, knowledge base |
 | `write-post` | Master orchestrator — runs the full pipeline in order |
 | `topic-scout` | Step 0 (optional) — when there's no seed topic yet, scan knowledge/ + the web for candidates and get a topic-pick approval before `trend-retrieve` |
+| `keyword-research` | Optional opening step — keyword ledger, Keyword Planner volumes, SERP check + **topic gate**. On when the constitution has a Keyword Research section |
 | `trend-retrieve` | Step 1 — research real audience pain points around a seed topic |
 | `serp-analyze` | Step 2 — find the content gap versus what's already ranking |
 | `idea-refine` | Step 3 — concrete post plan + **1st approval gate** |
@@ -38,8 +39,15 @@ Since this is a private repository, Claude Code needs GitHub access to fetch it 
 | `draft-write` | Step 7 — full draft in brand voice (Korean posts also checked against `references/korean-ai-tells.md`) + **4th approval gate** |
 | `image-generate` | Step 8 — produce approved in-body visuals: AI-generate illustrations via a configured backend, or source/capture diagram-and-reference images from the web or official materials + **5th approval gate** |
 | `thumbnail-copy` | Step 9 — hand-written thumbnail/hero display copy, grounded in the draft + **6th approval gate** |
+| `comic-handoff` | Optional — brief the comic plugin from the approved article + **script and image-cost gates**. On when the constitution has a Comic section |
 | `seo-vet` | Step 10 — final checklist vetting + **7th (final) approval gate** |
 | `knowledge-capture` | On-demand — file a reusable fact into the project's knowledge base, cross-linked |
+
+## Optional sections
+
+`Keyword Research`, `Approval Gates` and `Comic` in `CONSTITUTION.md` are opt-in. A project without them runs the same steps and the same 7 gates as before 0.4.0.
+
+Tests: `uv run --with pytest pytest plugins/blog-content-pipeline/tests`
 
 ## Origin
 

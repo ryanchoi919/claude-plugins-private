@@ -7,6 +7,8 @@ description: Step 5 of the content pipeline — design the post's H1-H3 structur
 
 Fifth step of the content pipeline, and the **second approval gate**. Turns verified facts into a structure before any prose gets written.
 
+**Gate override:** if `CONSTITUTION.md` has an **Approval Gates** section and `outline` is not listed there, do not stop at this step's approval. Continue to the next step and include this step's output in the report at the next listed gate. Without that section, the approval below always applies.
+
 ## Steps
 
 1. Using the approved plan (`idea-refine`) and verified facts (`fact-enrich`), design a full H1-H3 outline plus 3 FAQ questions.

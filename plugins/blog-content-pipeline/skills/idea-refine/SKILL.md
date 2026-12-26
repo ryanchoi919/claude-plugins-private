@@ -7,6 +7,8 @@ description: Step 3 of the content pipeline — turn the content gap into a conc
 
 Third step of the content pipeline, and the **first approval gate**. Turns the content gap from `serp-analyze` into a concrete, user-approved plan before any research spend or writing happens.
 
+**Gate override:** if `CONSTITUTION.md` has an **Approval Gates** section and `idea` is not listed there, do not stop at this step's approval. Continue to the next step and include this step's output in the report at the next listed gate. In that case also skip the check-in and the source request in steps 4-5, and use whatever is already in `sources/`. Without that section, the approval below always applies.
+
 ## Steps
 
 1. Create the post's dedicated working folder: `content/posts/{category}/{slug}/sources/` (adjust the base path if the constitution specifies a different content directory). `{category}` must be one of the categories listed in `CONSTITUTION.md`'s Content Taxonomy. Just create the folder — don't ask the user for anything yet.

@@ -17,6 +17,14 @@ If the user (or the scheduled run invoking this pipeline) hasn't given a seed to
 
 If a seed topic is already in hand, skip `topic-scout` entirely and start at step 1.
 
+## Optional sections that change the run
+
+Check `CONSTITUTION.md` for these three sections. **If none is present, ignore this part: the order and gates below apply unchanged.**
+
+- **Keyword Research** → run `keyword-research` first, in place of `topic-scout`. It has its own gate, `topic`. If the user already gave a topic, it still runs, limited to that topic.
+- **Comic** → run `comic-handoff` after `image-generate` and `thumbnail-copy`, right before `seo-vet`. It has two gates: `script` and `image-cost`.
+- **Approval Gates** → stop only at the gates it lists. Names: `topic`, `idea`, `outline`, `metadata`, `draft`, `images`, `thumbnail`, `script`, `image-cost`, `final`. A skipped gate skips the stop, not the step, and its output is shown at the next listed gate. `draft` and `final` always stop, and so does `image-cost` whenever a comic image would be generated, even if the section leaves them out.
+
 ## Pipeline order
 
 Run these in sequence. Steps 1-2 and 4 chain automatically with no approval needed in between. Steps 3, 5, 6, 7, 8, 9, 10 each end in an explicit approval gate — do not proceed past a gate until the user has approved that step's output.
@@ -39,7 +47,7 @@ Run these in sequence. Steps 1-2 and 4 chain automatically with no approval need
 
 ## Rules
 
-- Never skip a gate. If the user's initial request already contains enough detail to answer a later step's questions, still run every step in order and surface those answers there — don't shortcut the sequence.
+- Never skip a gate that applies (all of them, unless the constitution has an Approval Gates section). If the user's initial request already contains enough detail to answer a later step's questions, still run every step in order and surface those answers there — don't shortcut the sequence.
 - If the user interrupts mid-pipeline with a change (e.g., "actually make it about X instead"), treat that as a revision to whichever step is currently active, re-run that step's approval, and only then continue.
 - Communicate with the user in whatever language the constitution or the user's own messages establish — this file itself doesn't dictate that.
 - Committing or publishing the resulting file is a separate action the user takes after the final approval — this pipeline's job ends at "vetted and approved," not at "pushed."

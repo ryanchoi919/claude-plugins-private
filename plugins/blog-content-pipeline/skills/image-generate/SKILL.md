@@ -14,6 +14,10 @@ Eighth step of the content pipeline, and the **fifth approval gate**. Produces e
 - **Generated-type** (illustrations, scene depictions) → [Generating illustrations](#generating-illustrations-generated-type)
 - **Diagram/capture-type** (screenshots, official-blog/press images, maps, structured reference visuals) → [Sourcing capture-type assets](#sourcing-capture-type-assets-diagramcapture-type)
 
+A **Comic-type** asset (only planned when the constitution has a Comic section) is not handled here: leave it to `comic-handoff`, and process only the other assets.
+
+**Gate override:** if `CONSTITUTION.md` has an **Approval Gates** section and `images` is not listed there, do not stop at this step's approval; show these assets at the next listed gate. Without that section, the approval below always applies.
+
 A single asset batch from `asset-metadata` will often contain both types — process each asset under its own procedure rather than picking one procedure for the whole batch.
 
 ## Generating illustrations (Generated-type)

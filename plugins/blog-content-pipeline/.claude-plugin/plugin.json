@@ -1,7 +1,7 @@
 {
   "name": "blog-content-pipeline",
-  "version": "0.3.1",
-  "description": "Constitution-driven, approval-gated content pipeline for niche blogs: (optional) topic scouting -> trend research -> SERP gap analysis -> idea refinement -> fact enrichment -> outline -> asset/metadata -> image generation -> draft -> thumbnail copy -> SEO vetting -> knowledge capture.",
+  "version": "0.4.0",
+  "description": "Constitution-driven, approval-gated content pipeline for niche blogs: (optional) topic scouting -> trend research -> SERP gap analysis -> idea refinement -> fact enrichment -> outline -> asset/metadata -> image generation -> draft -> thumbnail copy -> SEO vetting -> knowledge capture. Optional per project: keyword-volume research and article-to-comic handoff.",
   "author": {
     "name": "ryanchoi"
   }

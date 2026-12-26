@@ -5,7 +5,7 @@ description: Set up or update this project's CONSTITUTION.md — the brand voice
 
 # Constitution
 
-Every other skill in this plugin (`trend-retrieve`, `serp-analyze`, `idea-refine`, `fact-enrich`, `outline`, `asset-metadata`, `draft-write`, `image-generate`, `thumbnail-copy`, `seo-vet`, `knowledge-capture`) is content-agnostic by design: none of them hardcode a brand, a voice, or a formatting convention. Instead, each one starts by reading `CONSTITUTION.md` at the project root. This skill creates or updates that file.
+Every other skill in this plugin (`keyword-research`, `trend-retrieve`, `serp-analyze`, `idea-refine`, `fact-enrich`, `outline`, `asset-metadata`, `draft-write`, `image-generate`, `thumbnail-copy`, `comic-handoff`, `seo-vet`, `knowledge-capture`) is content-agnostic by design: none of them hardcode a brand, a voice, or a formatting convention. Instead, each one starts by reading `CONSTITUTION.md` at the project root. This skill creates or updates that file.
 
 This is what makes the pipeline portable across unrelated blogs: the same plugin, installed into two different repos, produces two very different-sounding posts because it reads two different constitutions.
 
@@ -63,6 +63,25 @@ This is what makes the pipeline portable across unrelated blogs: the same plugin
 - CTA pattern: <where/how a CTA appears in a post>
 - Publishing cadence: <e.g., 2x/week, pillar + supporting post rotation>
 - Primary SEO approach: <e.g., long-tail keywords first>
+
+## Keyword Research (optional)
+- Market: <country + search language, e.g., US / en>
+- Ledger: <path, e.g., research/keywords.csv>
+- Query patterns: [<"{romanized} meaning">, <"what does {romanized} mean">, ...]
+- Article working folder: <e.g., articles/<slug>/>
+- Leave this section out to keep topic selection as it is. Adding it turns on the `keyword-research` step.
+
+## Approval Gates (optional)
+- Stop at: [<any of: topic, idea, outline, metadata, draft, images, thumbnail, script, image-cost, final>]
+- Leave this section out to keep every gate. `draft`, `final` and (for comics) `image-cost` always stop.
+
+## Comic (optional)
+- Plugin: <e.g., webtoon-desk>
+- Default panels: <e.g., 6>
+- Position in the article: <e.g., right after the answer box>
+- Output folder: <e.g., webtoon/epNN-<slug>/>
+- Art rules and commands: <document path>
+- Leave this section out if posts have no comic. Adding it turns on the `comic-handoff` step.
 
 ## Knowledge Base (optional)
 - Path: <e.g., knowledge/>

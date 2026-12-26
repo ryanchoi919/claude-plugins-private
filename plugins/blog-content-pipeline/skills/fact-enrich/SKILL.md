@@ -5,7 +5,7 @@ description: Step 4 of the content pipeline — verify and enrich the approved p
 
 # Fact Enricher
 
-Fourth step of the content pipeline. Runs only after the user has approved the plan from `idea-refine`. Turns the approved plan into verified, citable facts.
+Fourth step of the content pipeline. Runs only after the user has approved the plan from `idea-refine` (or, when the constitution's Approval Gates section leaves out `idea`, once that plan is complete). Turns the approved plan into verified, citable facts.
 
 ## Steps
 

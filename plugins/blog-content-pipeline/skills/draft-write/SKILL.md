@@ -7,6 +7,8 @@ description: Step 7 of the content pipeline — write the full post draft in the
 
 Seventh step of the content pipeline, and the **fourth approval gate**. Produces the actual post body. Runs before `image-generate` on purpose: the actual asset generation is grounded in this finished text, not the outline.
 
+**Gate override:** if `CONSTITUTION.md` has an **Approval Gates** section and `draft` is not listed there, do not stop at this step's approval. Continue to the next step and include this step's output in the report at the next listed gate. When earlier gates were skipped, report the plan (target reader, keyword, title options, outline) together with the draft, so the user can reject the direction as well as the text. If they reject the direction, go back to `idea-refine`. Without that section, the approval below always applies.
+
 ## Steps
 
 1. Write the full draft at the project's content path (e.g. `content/posts/{category}/{slug}/index.md` — adjust to whatever the constitution's Formatting Rules specify), following the approved outline, metadata, and asset placements exactly.
